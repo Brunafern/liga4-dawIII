@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "rootDir": "src",
+    "outDir": "public/js",
+    "types": [],
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/client", "src/shared"]
+}
